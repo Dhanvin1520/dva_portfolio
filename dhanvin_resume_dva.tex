@@ -1,0 +1,200 @@
+%-------------------------
+% Resume — Dhanvin Vadlamudi
+%-------------------------
+\documentclass[letterpaper,10.5pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{geometry}
+\usepackage{xcolor}
+
+\geometry{
+  top=0.2in,
+  bottom=0.2in,
+  left=0.5in,
+  right=0.5in
+}
+
+% Blue hyperlinks
+\hypersetup{
+  colorlinks=true,
+  urlcolor=[RGB]{0,80,180},
+  linkcolor=[RGB]{0,80,180}
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section: bold, uppercase, with rule
+\titleformat{\section}{
+  \vspace{-10pt}\bfseries\raggedright\normalsize
+}{}{0em}{\MakeUppercase}[\color{black}\titlerule\vspace{-6pt}]
+
+\pdfgentounicode=1
+
+%--- Custom commands ---
+\newcommand{\resumeItem}[1]{
+  \item\small{#1\vspace{-2pt}}
+}
+
+% Experience:
+%   Line 1: Bold Role (left)   |   Bold Date (right)
+%   Line 2: Italic Company (left)  |  italic Location (right)
+\newcommand{\resumeSubheading}[4]{
+  \vspace{5pt}\item[]
+    \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} \textnormal{·} \textit{\small #3} \textnormal{·} \textit{\small #4} & \textbf{\small #2} \\
+    \end{tabular*}\vspace{-2pt}
+}
+
+% Education row
+\newcommand{\resumeEduEntry}[4]{
+  \vspace{-1pt}\item[]
+    \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \small #2 \\
+      \small #3 & \small \textit{#4} \\
+    \end{tabular*}\vspace{-6pt}
+}
+
+% Project:
+%   Line 1: Bold "Title · Subtitle"  (left)  |  GitHub (right)
+%   Line 2: small dark-gray italic tech stack
+% Args: #1=title, #2=techstack, #3=github-url
+\newcommand{\resumeProject}[3]{
+  \vspace{2pt}\item[]
+    \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} &
+      \href{#3}{\small GitHub} \\
+    \end{tabular*}
+    \vspace{-2pt}
+    {\footnotesize\color{black!65}\textit{#2}}
+    \vspace{-2pt}
+}
+
+\newcommand{\resumeListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.18in, label=\textbullet, topsep=4pt, itemsep=2pt, parsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{0pt}}
+
+%=============================================================
+\begin{document}
+
+%---------- HEADING ----------
+{\huge \textbf{Dhanvin Vadlamudi}} \\[3pt]
+\small
+\textbf{Phone:} \href{tel:+917780691593}{+91 77806 91593} \quad
+\textbf{Email:} \href{mailto:dhanvin.vadlamudi265@gmail.com}{dhanvin.vadlamudi265@gmail.com} \\[2pt]
+\href{https://www.linkedin.com/in/dhanvin-vadlamudi-365614318/}{LinkedIn} \enspace $\bullet$ \enspace
+\href{https://github.com/Dhanvin1520}{GitHub} \enspace $\bullet$ \enspace
+\href{https://leetcode.com/u/dhanvin_1520/}{LeetCode} \enspace $\bullet$ \enspace
+\href{https://dhanvin-vadlamudi.vercel.app/}{Portfolio}
+
+\vspace{1pt}
+
+%---------- SUMMARY ----------
+\section{Summary}
+\vspace{2pt}
+\small{Data Analyst and Data Scientist with experience building predictive models, interactive dashboards, and ETL pipelines. Proven ability to translate complex datasets into actionable business intelligence using Python, Tableau, and SQL to drive strategic decision-making and operational efficiency.}
+\vspace{1pt}
+
+%---------- EDUCATION ----------
+\section{Education}
+\resumeListStart
+  \resumeEduEntry
+    {Bachelor of Technology in Computer Science (Artificial Intelligence)}{2024 -- 2028}
+    {Newton School of Technology, Rishihood University}{Delhi NCR}
+\resumeListEnd
+
+%---------- EXPERIENCE ----------
+\section{Experience}
+\resumeListStart
+
+  \resumeSubheading
+    {Software Engineer Intern}{Jun 2025 -- Oct 2025}
+    {Thoughtiv}{Hyderabad, Hybrid}
+  \resumeItemListStart
+    \resumeItem{Built a full-stack SEO automation platform with backend APIs, data pipelines, web scraping modules, and a Chrome extension, enabling one-click directory submissions and reducing submission time from 15 minutes to under 3 minutes per task (\textasciitilde80\% reduction in manual effort).}
+    \resumeItem{Replaced a brittle keyword-matching system with a SpaCy-based NLP pipeline for entity recognition, improving classification reliability across a 500-document test set on CPU-only infrastructure.}
+    \resumeItem{Owned 2 production deployments with version control and live monitoring, maintaining 99.5\%+ uptime with zero critical failures.}
+  \resumeItemListEnd
+
+  \resumeSubheading
+    {Freelance Web Developer}{Mar 2025 -- May 2025}
+    {Independent}{Remote}
+  \resumeItemListStart
+    \resumeItem{Built and deployed full-stack client applications using React and Node.js, delivering production-ready systems with payment and booking API integrations across multiple client engagements.}
+    \resumeItem{Managed the full delivery lifecycle --- requirements, development, deployment, debugging, and iterative updates --- independently across all projects.}
+  \resumeItemListEnd
+
+\resumeListEnd
+
+%---------- PROJECTS ----------
+\section{Projects}
+\resumeListStart
+
+  \resumeProject
+    {Telecom Customer Churn Analytics · Strategic Churn \& Revenue Risk Analysis}
+    {Python, Tableau, Excel, SQL, Pandas}
+    {https://github.com/Dhanvin1520/dva-telecom-analytics} 
+  \resumeItemListStart
+    \resumeItem{Analyzed 7,043 telecom customer records to identify major churn drivers and revenue-risk segments using Python and Tableau.}
+    \resumeItem{Built interactive executive and operational dashboards tracking churn KPIs, contract behavior, payment methods, and customer demographics.}
+    \resumeItem{Identified that month-to-month contracts contributed \textasciitilde88\% of churn and electronic check users accounted for \textasciitilde57\% of total customer exits.}
+    \resumeItem{Developed business retention strategies focused on contract migration, auto-pay incentives, and senior-citizen retention programs to reduce estimated monthly revenue loss.}
+  \resumeItemListEnd
+
+  \resumeProject
+    {Healthcare Readmission Analytics Platform · Predictive Resource Optimization}
+    {Python, Tableau, Pandas, ETL Pipelines}
+    {https://github.com/Dhanvin1520/SectionC_G-10_DiabetesReadmissionAnalysis} 
+  \resumeItemListStart
+    \resumeItem{Processed and analyzed 101,766 clinical records using Python-based ETL workflows and statistical analysis techniques.}
+    \resumeItem{Engineered cleaned healthcare datasets through missing-value handling, demographic normalization, and feature standardization for predictive analysis.}
+    \resumeItem{Developed interactive Tableau dashboards for monitoring 30-day readmission rates, patient risk factors, and treatment behavior patterns.}
+    \resumeItem{Delivered data-driven recommendations supporting hospital resource optimization and reduction of avoidable readmissions.}
+  \resumeItemListEnd
+
+
+
+\resumeListEnd
+
+%---------- TECHNICAL SKILLS ----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.0in, label={}]
+  \small{\item{
+    \textbf{Languages:} Python, SQL, R, Bash \\[2pt]
+    \textbf{Data Analytics \& Viz:} Tableau, Power BI, Advanced Excel, Pandas, NumPy, Matplotlib, Seaborn \\[2pt]
+    \textbf{Machine Learning:} Scikit-learn, XGBoost, PyTorch, Statistical Modeling, Predictive Analytics, NLP \\[2pt]
+    \textbf{Data Engineering:} ETL Pipelines, Data Modeling, Web Scraping, REST APIs \\[2pt]
+    \textbf{Databases:} PostgreSQL, MySQL, MongoDB, SQLite \\[2pt]
+    \textbf{Tools \& Platforms:} Docker, Git, AWS (EC2, S3), Streamlit, Jupyter Notebooks, GitHub Actions
+  }}
+\end{itemize}
+\vspace{-2pt}
+
+%---------- EXTRACURRICULAR ----------
+\section{Achievements}
+\begin{itemize}[leftmargin=0.18in, label=\textbullet, topsep=2pt, itemsep=0pt]
+  \small{
+    \item \textbf{Full-Stack Development Bootcamp} --- Alfaleus Technology, IIT Hyderabad (Jul 2025). Selected from the top 10\% of 1,200+ applicants; completed projects in full-stack automation, Chrome extensions, web scraping, and backend API integrations.
+    \item \textbf{Reliance Foundation Undergraduate Scholar} --- Awarded a merit-based scholarship for undergraduate studies in recognition of academic achievement.
+  }
+\end{itemize}
+
+\end{document}
